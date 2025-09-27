@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homepage</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+<body>
+    <div class="main">
+        <div class="navbar">
+            <div class="icon">
+                <h2 class="logo">StudentParticipation</h2>
+            </div>
+            <div class="menu">
+                <ul>
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/classrooms">Classrooms</a></li>
+                    <li><a href="/about">About us</a></li>
+                    <li><a href="/contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="search">
+                <form action="/search" method="get">
+                    <label for="search-input" class="visually-hidden">Search</label>
+                    <input type="search" id="search-input" class="srch" placeholder="Type to search">
+                    <button type="submit" class="btn">Search</button>
+                </form>
+            </div>
+            <div class="hamburger" aria-label="Toggle menu">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="text-section">
+                <h1><span>Empowering Active Engagement,</span> Tracking Pathways to Success</h1>
+                <p class="par">The Student Participation Tracker is a tool designed to help educators monitor and encourage 
+                    student engagement in classroom activities. It allows teachers to record participation metrics, such as 
+                    attendance, contributions to discussions, and completion of tasks, in an organized and efficient manner. 
+                    By providing a clear overview of each student's involvement, the tracker supports instructors in fostering 
+                    an inclusive and interactive learning environment, identifying areas where students may need additional 
+                    support, and promoting active participation</p>
+                <a href="/start" class="cn">Let's Start</a>
+            </div>     
+        </div>
+
+        <div class="form">
+            <h2>Events And Schedule <i class="fa-regular fa-calendar"></i></h2>
+            <div class="schedule-container">
+                <h3>Upcoming Events</h3>
+                <ul class="event-list">
+                    <li>
+                        <span class="event-date">Oct 10, 2025</span>
+                        <span class="event-time">10:00 AM - 12:00 PM</span>
+                        <span class="event-title">Parent-Teacher Conference</span>
+                        <span class="event-location">Room 101</span>
+                    </li>
+                    <li>
+                        <span class="event-date">Oct 15, 2025</span>
+                        <span class="event-time">2:00 PM - 3:30 PM</span>
+                        <span class="event-title">Science Fair</span>
+                        <span class="event-location">School Gymnasium</span>
+                    </li>
+                    <li>
+                        <span class="event-date">Oct 20, 2025</span>
+                        <span class="event-time">9:00 AM - 11:00 AM</span>
+                        <span class="event-title">Math Olympiad</span>
+                        <span class="event-location">Lecture Hall</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const hamburger = document.querySelector('.hamburger');
+        const menu = document.querySelector('.menu ul');
+
+        hamburger.addEventListener('click', () => {
+            menu.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>

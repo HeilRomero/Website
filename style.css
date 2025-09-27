@@ -1,0 +1,364 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Lato', sans-serif;
+}
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    border: 0;
+}
+
+.main {
+    width: 100%;
+    min-height: 100vh;
+    background: linear-gradient(rgba(0, 0, 255, 0.8), rgba(0, 0, 0, 0.2)), url('1.png') no-repeat center/cover;
+    display: flex;
+    flex-direction: column;
+}
+
+.navbar {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.icon .logo {
+    color: #7dcfb6;
+    font-size: 35px;
+    cursor: pointer;
+}
+
+.menu ul {
+    display: flex;
+    gap: 30px;
+}
+
+.menu ul li {
+    list-style: none;
+}
+
+.menu ul li a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.menu ul li a:hover {
+    color: #1d4e89;
+}
+
+.search {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.search form {
+    display: flex;
+    align-items: center;
+}
+
+.srch {
+    width: 150px;
+    height: 40px;
+    background: transparent;
+    border: 1px solid #7dcfb6;
+    color: #fff;
+    padding: 0 10px;
+    border-radius: 5px 0 0 5px;
+    font-size: 16px;
+}
+
+.btn {
+    width: 70px;
+    height: 40px;
+    background: #7dcfb6;
+    border: 1px solid #7dcfb6;
+    border-radius: 0 5px 5px 0;
+    color: #fff;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: background 0.3s, color 0.3s;
+}
+
+.btn:hover {
+    background: linear-gradient(90deg, #7dcfb6, #1d4e89);
+}
+
+.hamburger {
+    display: none;
+    cursor: pointer;
+    font-size: 30px;
+    color: #7dcfb6;
+}
+
+.content {
+    width: 90%;
+    max-width: 1200px;
+    margin: 50px auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    color: #f8f8f8;
+    padding: 0 20px;
+}
+
+.text-section {
+    flex: 1;
+    min-width: 300px;
+}
+
+.text-section h1 {
+    font-size: 50px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.text-section h1 span {
+    color: #7dcfb6;
+}
+
+.par {
+    margin: 20px 0;
+    line-height: 1.5;
+    font-size: 16px;
+}
+
+.cn {
+    background: #7dcfb6;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background 0.3s;
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.cn:hover {
+    background: linear-gradient(90deg, #7dcfb6, #1d4e89);
+}
+
+.form {
+    width: 90%;
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.form h2 {
+    font-size: 1.8em;
+    color: #1d4e89;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.schedule-container {
+    margin-top: 20px;
+}
+
+.schedule-container h3 {
+    font-size: 1.5em;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.event-list {
+    list-style: none;
+    padding: 0;
+}
+
+.event-list li {
+    display: grid;
+    grid-template-columns: 100px 100px auto 150px;
+    gap: 10px;
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+    align-items: center;
+    color: #333;
+}
+
+.event-date, .event-time, .event-title, .event-location {
+    font-size: 1em;
+}
+
+.event-title {
+    font-weight: bold;
+}
+
+@media (max-width: 920px) {
+    .main {
+        background-position: center top;
+        background-size: cover;
+        background-attachment: scroll;
+    }
+
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .menu ul {
+        flex-direction: column;
+        width: 100%;
+        gap: 15px;
+    }
+
+    .search {
+        width: 100%;
+        justify-content: flex-start;
+    }
+
+    .srch {
+        width: 70%;
+        max-width: none;
+    }
+
+    .btn {
+        width: 30%;
+    }
+
+    .content {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .text-section h1 {
+        font-size: 40px;
+    }
+
+    .event-list {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .menu ul {
+        display: none;
+        flex-direction: column;
+        background: rgba(0, 0, 0, 0.95);
+        position: absolute;
+        top: 80px;
+        right: 5%;
+        width: 90%;
+        max-width: 300px;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+        z-index: 100;
+        transition: opacity 0.3s ease, transform 0.3s ease;
+        transform: translateY(-10px);
+        opacity: 0;
+    }
+
+    .menu ul.active {
+        display: flex;
+        transform: translateY(0);
+        opacity: 1;
+    }
+
+    .menu ul li {
+        margin: 10px 0;
+        text-align: center;
+    }
+
+    .menu ul li a {
+        font-size: 18px;
+        padding: 10px 0;
+        display: block;
+    }
+
+    .hamburger {
+        display: block;
+        position: absolute;
+        right: 20px;
+        top: 20px;
+    }
+
+    .text-section h1 {
+        font-size: 32px;
+    }
+
+    .par {
+        font-size: 14px;
+    }
+
+    .event-list li {
+        grid-template-columns: 1fr;
+        text-align: left;
+    }
+
+    .event-date, .event-time, .event-title, .event-location {
+        font-size: 0.9em;
+    }
+}
+
+@media (max-width: 480px) {
+    .main {
+        background-position: center top;
+    }
+
+    .srch {
+        width: 65%;
+    }
+
+    .btn {
+        width: 35%;
+    }
+
+    .content {
+        margin: 30px auto;
+        padding: 0 10px;
+    }
+
+    .text-section h1 {
+        font-size: 28px;
+    }
+
+    .form {
+        padding: 15px;
+    }
+
+    .form h2 {
+        font-size: 1.5em;
+    }
+
+    .schedule-container h3 {
+        font-size: 1.3em;
+    }
+
+    .event-list li {
+        padding: 8px;
+    }
+
+    .event-date, .event-time, .event-title, .event-location {
+        font-size: 0.85em;
+    }
+}
